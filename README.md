@@ -1,2 +1,1 @@
-# late-to-work-excuse
-make.fun one-line excuse contest entry
+# Late to Work Excuse
